@@ -13,7 +13,7 @@
 </p>
 
 ## 🚀 About Me
-I’m a 3rd-year B.Tech CSE student at Maharaja Agrasen Institute of Technology, Delhi, with a strong interest in **AI/ML, Computer Vision, Generative AI, and model deployment**.  
+I'm a CSE student (2027 batch) at Maharaja Agrasen Institute of Technology, Delhi, with a strong interest in **AI/ML, Computer Vision, Generative AI, and model deployment**.  
 I enjoy building practical end-to-end projects — from data preprocessing and model training to inference APIs and retrieval-based AI systems.
 
 ---
