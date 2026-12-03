@@ -48,6 +48,7 @@ That means hybrid retrieval with LLM explanations that have to cite their eviden
 | 🎭 [**Deepfake Detection System**](https://github.com/Lokeshm25/DeepFake_Detection_SIC) | Video detector: EfficientNet-B3 frames + Bi-LSTM with attention + calibrated stacked ensemble, trained on 5,083 FF++/DFDC videos. **~0.97 AUC** in-domain; honestly reported **0.65** (95% CI 0.62–0.68) on unseen Celeb-DF v2. Reproducible stack with provenance manifests and 190+ tests. | PyTorch · EfficientNet · Bi-LSTM · scikit-learn |
 | 🤖 [**Conversational Recommender Agent**](https://github.com/Lokeshm25/SHL_assessment_task) · [Live demo](https://lokeshm25-shl-assessment-task.hf.space) | Router–Synthesizer agent built without LangChain: the router extracts intent and constraints as strict JSON, the synthesizer answers only from retrieved context (FAISS + exact match). | Groq · Llama-3 · FAISS · FastAPI · HF Spaces |
 | 🚦 [**OmniGuard-Vision**](https://github.com/Shivu384/gridlock-_flipkart2.0) · [Live demo](https://huggingface.co/spaces/Lokeshm25/OmniGuard-Vision) | Edge-to-cloud AI traffic-enforcement platform for Flipkart Gridlock 2.0 (Round 2). I was team lead and systems architect: architecture, proposal and deployment. | YOLO · EasyOCR · Kafka · MongoDB · FastAPI · React · Docker |
+| 🛰️ [**OrbitDesk Support Agent**](https://github.com/Lokeshm25/OrbitDesk_Support_Agent) | Local-first support agent in LangGraph: triage → hybrid BM25 + dense retrieval → grounded JSON answers → deterministic verifier that checks schema, citations and guardrails, with one revision retry before a safe fallback. No remote LLM APIs; routing and end-to-end tests. | LangGraph · Qwen2.5-1.5B · sentence-transformers · BM25 · pytest |
 | 🚫 [**NSFW Image Detector**](https://github.com/Lokeshm25/NSFW_Image_Detector_API) | FastAPI image classifier with confidence scores and API-key auth, inside a Chrome extension with toxic-text and URL filtering. Top 15 / 200+ at Vihaan 8.0 (DTU). | FastAPI · Hugging Face · JavaScript |
 
 <details>
@@ -57,7 +58,7 @@ That means hybrid retrieval with LLM explanations that have to cite their eviden
 - [**Face Recognition System**](https://github.com/Lokeshm25/Face_Recognition_System) (Feb 2025): MTCNN detection, FaceNet embeddings and an SVM classifier.
 - [**Vehicle Detection**](https://github.com/Lokeshm25/Vehicle_Detection) (Sep 2024): YOLOv3 + OpenCV on images and video.
 - **SSD object detection** (May 2025): SSD with a MobileNetV2 backbone on Pascal VOC.
-- Also on my profile: [HaloSense](https://github.com/Lokeshm25/halosense) (team project, a multimodal AI pipeline for Formula 1 driver telemetry), [OrbitDesk Support Agent](https://github.com/Lokeshm25/OrbitDesk_Support_Agent) (local-first support agent over a Markdown knowledge base) and [resume_matching_engine](https://github.com/Lokeshm25/resume_matching_engine) (hackathon challenge).
+- Also on my profile: [ml-from-scratch](https://github.com/Lokeshm25/ml-from-scratch) (learning repo for ML fundamentals: logistic regression with gradient descent and a 2-layer neural network with backprop, built from scratch) and [resume_matching_engine](https://github.com/Lokeshm25/resume_matching_engine) (hackathon challenge).
 
 </details>
 
